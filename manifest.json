@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "TikTok+",
   "version": "1.5.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnk7VWMOUl6os0QORZgz6ESrJkTsMhEl67hkB2FoAlEF6DaWD+PmYeh6nT1aAFVyHVKtKCKKFOEV7G7JloLZ7RKRomIBCOeuIYmKjpaatir7ocE6gRLDKqqDd656YnCqW46aITlbvAJDiVhJ65pvvtsZq1R9nrpexoUGxh+UgfLd4HpvPmy+X8XtOOjLyK5qTkRDQ+Y5r1gA2mcT+jsBTyr/OSpOgte5zInGQPl7kFDLwUaReajOLxSTMy0YW4vCjOaZJz2TRTfJSDBpmwW+BbFledflC+YkJs8J+EjdC5ZjITorwOdmJWzF7klPC54LyOOZNJkdt6d1ZXg22hnlFGwIDAQAB",
   "default_locale": "en",
   "description": "__MSG_extDescription__",
   "permissions": ["downloads", "declarativeNetRequestWithHostAccess", "storage", "unlimitedStorage", "scripting", "cookies"],
